@@ -1,0 +1,7 @@
+# 급여명세서 이메일 발송을 사용하려면 이 파일을 복사해 .env 로 이름을 바꾸고 값을 채워주세요.
+# Gmail 예시: 구글 계정 > 보안 > 2단계 인증 켠 후 "앱 비밀번호" 발급받아 SMTP_PASSWORD에 입력
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@gmail.com
+SMTP_PASSWORD=your_app_password
+SMTP_FROM_NAME=스탠다드치과
